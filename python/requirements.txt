@@ -1,0 +1,7 @@
+pandas
+mysql-connector-python
+sqlalchemy
+python-dotenv
+requests
+dash
+plotly
